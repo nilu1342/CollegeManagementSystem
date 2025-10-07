@@ -71,15 +71,18 @@ builder.Services.AddApiVersioning(options =>
 });
 
 // ---------------------------
-// CORS
+// CORS - Allow frontend + localhost
 // ---------------------------
 builder.Services.AddCors(options =>
 {
-    options.AddPolicy("AllowAll", policy =>
+    options.AddPolicy("AllowFrontend", policy =>
     {
-        policy.AllowAnyOrigin()
-              .AllowAnyHeader()
-              .AllowAnyMethod();
+        policy.WithOrigins(
+            "https://college-management-frontend-eight.vercel.app", // deployed frontend
+            "http://localhost:3000"                                   // local frontend
+        )
+        .AllowAnyHeader()
+        .AllowAnyMethod();
     });
 });
 
@@ -155,7 +158,7 @@ app.Use(async (context, next) =>
 // Middleware
 // ---------------------------
 //app.UseHttpsRedirection();
-app.UseCors("AllowAll");
+app.UseCors("AllowFrontend");
 app.UseAuthentication();
 app.UseAuthorization();
 app.MapControllers();

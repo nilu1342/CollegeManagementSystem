@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CollegeManagementAPI3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+65ff8ff5cc9d6a078b0737824ac29f34e79bf268")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b65006b9057a9a909bcb3ef4e0c3401ecd576687")]
 [assembly: System.Reflection.AssemblyProductAttribute("CollegeManagementAPI3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CollegeManagementAPI3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
