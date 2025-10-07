@@ -1,0 +1,27 @@
+2025-10-04 14:39:35.355 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 14:39:35.483 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 14:39:35.976 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 14:39:35.976 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 14:39:43.719 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-04 14:39:44.680 +05:30 [INF] Now listening on: https://localhost:7120
+2025-10-04 14:39:44.697 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-04 14:39:44.998 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-04 14:39:45.111 +05:30 [INF] Hosting environment: Development
+2025-10-04 14:39:45.113 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-04 14:39:45.117 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-04 14:39:46.007 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 892.3566ms
+2025-10-04 14:39:47.430 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-04 14:39:47.430 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-04 14:39:47.516 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 85.9085ms
+2025-10-04 14:39:47.604 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 174.1253ms
+2025-10-04 14:39:48.340 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-04 14:39:48.389 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 48.5432ms
+2025-10-04 14:40:00.433 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-04 14:40:00.486 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 53.109ms
+2025-10-04 14:40:00.597 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-04 14:40:00.597 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-04 14:40:00.619 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 21.3261ms
+2025-10-04 14:40:00.631 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.3071ms
+2025-10-04 14:40:00.865 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-04 14:40:00.916 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 51.4189ms
+2025-10-04 14:40:10.898 +05:30 [INF] Application is shutting down...

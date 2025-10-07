@@ -1,0 +1,29 @@
+2025-10-04 14:38:54.678 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 14:38:54.792 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 14:38:56.503 +05:30 [INF] Executed DbCommand (67ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-04 14:38:56.803 +05:30 [INF] Executed DbCommand (177ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-10-04 14:38:56.848 +05:30 [INF] Executed DbCommand (41ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-04 14:38:56.860 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-10-04 14:38:57.025 +05:30 [INF] Executed DbCommand (80ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2025-10-04 14:38:57.071 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-04 14:39:34.825 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-04 14:39:35.257 +05:30 [INF] Now listening on: https://localhost:7120
+2025-10-04 14:39:35.267 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-04 14:39:35.569 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-04 14:39:35.643 +05:30 [INF] Hosting environment: Development
+2025-10-04 14:39:35.852 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-04 14:39:35.858 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-04 14:39:36.698 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 846.6227ms
+2025-10-04 14:39:38.384 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-04 14:39:38.398 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-04 14:39:38.413 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 15.0211ms
+2025-10-04 14:39:38.493 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 109.7156ms
+2025-10-04 14:39:39.261 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-04 14:39:39.296 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 34.1954ms

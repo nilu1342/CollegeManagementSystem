@@ -1,0 +1,759 @@
+2025-10-07 01:13:23.121 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 01:13:23.739 +05:30 [INF] Now listening on: https://localhost:7120
+2025-10-07 01:13:23.752 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-07 01:13:25.558 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-07 01:13:25.732 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-07 01:13:26.252 +05:30 [INF] Hosting environment: Development
+2025-10-07 01:13:26.355 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-07 01:13:28.690 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-07 01:13:28.790 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-07 01:13:28.839 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 3113.4786ms
+2025-10-07 01:13:28.938 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 248.6337ms
+2025-10-07 01:13:29.505 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 715.409ms
+2025-10-07 01:13:29.668 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-07 01:13:32.482 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 2813.7952ms
+2025-10-07 01:13:41.915 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7120/api/v1/Courses - null null
+2025-10-07 01:13:41.936 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:13:41.943 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7120/api/v1/Courses - 204 null null 27.3789ms
+2025-10-07 01:13:41.953 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/api/v1/Courses - null null
+2025-10-07 01:13:41.975 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:13:42.389 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '06-10-2025 17:40:04', Current time (UTC): '06-10-2025 19:43:42'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-10-07 01:13:42.428 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '06-10-2025 17:40:04', Current time (UTC): '06-10-2025 19:43:42'.
+2025-10-07 01:13:42.462 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|Student)
+2025-10-07 01:13:42.481 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-10-07 01:13:42.488 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/api/v1/Courses - 401 0 null 534.9365ms
+2025-10-07 01:13:42.494 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/api/v1/Courses - null null
+2025-10-07 01:13:42.510 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:13:42.523 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '06-10-2025 17:40:04', Current time (UTC): '06-10-2025 19:43:42'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-10-07 01:13:42.529 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '06-10-2025 17:40:04', Current time (UTC): '06-10-2025 19:43:42'.
+2025-10-07 01:13:42.542 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|Student)
+2025-10-07 01:13:42.546 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-10-07 01:13:42.571 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/api/v1/Courses - 401 0 null 77.3412ms
+2025-10-07 01:13:50.492 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7120/api/v1/Courses - null null
+2025-10-07 01:13:50.492 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7120/api/v1/Courses - null null
+2025-10-07 01:13:50.508 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:13:50.515 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:13:50.517 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7120/api/v1/Courses - 204 null null 25.3984ms
+2025-10-07 01:13:50.519 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7120/api/v1/Courses - 204 null null 26.4649ms
+2025-10-07 01:13:50.528 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/api/v1/Courses - null null
+2025-10-07 01:13:50.549 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:13:50.553 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '06-10-2025 17:40:04', Current time (UTC): '06-10-2025 19:43:50'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-10-07 01:13:50.562 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '06-10-2025 17:40:04', Current time (UTC): '06-10-2025 19:43:50'.
+2025-10-07 01:13:50.568 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|Student)
+2025-10-07 01:13:50.574 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-10-07 01:13:50.580 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/api/v1/Courses - 401 0 null 51.5628ms
+2025-10-07 01:13:50.584 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/api/v1/Courses - null null
+2025-10-07 01:13:50.603 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:13:50.616 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '06-10-2025 17:40:04', Current time (UTC): '06-10-2025 19:43:50'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-10-07 01:13:50.632 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '06-10-2025 17:40:04', Current time (UTC): '06-10-2025 19:43:50'.
+2025-10-07 01:13:50.639 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|Student)
+2025-10-07 01:13:50.649 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-10-07 01:13:50.652 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/api/v1/Courses - 401 0 null 67.6356ms
+2025-10-07 01:14:10.200 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7120/api/v1/Users/login - null null
+2025-10-07 01:14:10.215 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:14:10.218 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7120/api/v1/Users/login - 204 null null 18.0374ms
+2025-10-07 01:14:10.224 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7120/api/v1/Users/login - application/json 53
+2025-10-07 01:14:10.243 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:14:10.250 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3)'
+2025-10-07 01:14:10.330 +05:30 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(CollegeManagementAPI3.Dtos.LoginDto) on controller CollegeManagementAPI3.Controllers.UsersController (CollegeManagementAPI3).
+2025-10-07 01:14:11.504 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-07 01:14:11.509 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-07 01:14:12.957 +05:30 [INF] Executed DbCommand (178ms) [Parameters=[@__dto_Email_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[PasswordHash], [u].[Role], [u].[StudentId]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__dto_Email_0
+2025-10-07 01:14:13.261 +05:30 [INF] Executing OkObjectResult, writing value of type 'CollegeManagementAPI3.Models.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-07 01:14:13.305 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3) in 2957.4391ms
+2025-10-07 01:14:13.310 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3)'
+2025-10-07 01:14:13.336 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7120/api/v1/Users/login - 200 null application/json; charset=utf-8 3111.3201ms
+2025-10-07 01:14:18.376 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7120/api/v1/Students - null null
+2025-10-07 01:14:18.376 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7120/api/v1/Students - null null
+2025-10-07 01:14:18.404 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:14:18.412 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:14:18.417 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7120/api/v1/Students - 204 null null 41.1536ms
+2025-10-07 01:14:18.415 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7120/api/v1/Students - 204 null null 39.8389ms
+2025-10-07 01:14:18.423 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/api/v1/Students - null null
+2025-10-07 01:14:18.442 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:14:18.466 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3)'
+2025-10-07 01:14:18.474 +05:30 [INF] Route matched with {action = "GetStudents", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStudents() on controller CollegeManagementAPI3.Controllers.StudentsController (CollegeManagementAPI3).
+2025-10-07 01:14:18.556 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@__studentId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Department], [s].[Name], [s].[RollNo]
+FROM [Students] AS [s]
+WHERE [s].[Id] = @__studentId_0
+2025-10-07 01:14:18.590 +05:30 [INF] Executing OkObjectResult, writing value of type 'CollegeManagementAPI3.Models.ApiResponse`1[[System.Collections.Generic.List`1[[CollegeManagementAPI3.Models.Student, CollegeManagementAPI3, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-07 01:14:18.604 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3) in 125.0038ms
+2025-10-07 01:14:18.608 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3)'
+2025-10-07 01:14:18.608 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/api/v1/Students - null null
+2025-10-07 01:14:18.610 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/api/v1/Students - 200 null application/json; charset=utf-8 187.1832ms
+2025-10-07 01:14:18.620 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:14:18.636 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3)'
+2025-10-07 01:14:18.639 +05:30 [INF] Route matched with {action = "GetStudents", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStudents() on controller CollegeManagementAPI3.Controllers.StudentsController (CollegeManagementAPI3).
+2025-10-07 01:14:18.767 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__studentId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Department], [s].[Name], [s].[RollNo]
+FROM [Students] AS [s]
+WHERE [s].[Id] = @__studentId_0
+2025-10-07 01:14:18.773 +05:30 [INF] Executing OkObjectResult, writing value of type 'CollegeManagementAPI3.Models.ApiResponse`1[[System.Collections.Generic.List`1[[CollegeManagementAPI3.Models.Student, CollegeManagementAPI3, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-07 01:14:18.776 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3) in 132.6449ms
+2025-10-07 01:14:18.780 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3)'
+2025-10-07 01:14:18.783 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/api/v1/Students - 200 null application/json; charset=utf-8 175.1767ms
+2025-10-07 01:14:20.836 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7120/api/v1/Courses - null null
+2025-10-07 01:14:20.836 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7120/api/v1/Courses - null null
+2025-10-07 01:14:20.847 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:14:20.852 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:14:20.854 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7120/api/v1/Courses - 204 null null 17.9833ms
+2025-10-07 01:14:20.860 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7120/api/v1/Courses - 204 null null 24.3721ms
+2025-10-07 01:14:20.869 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/api/v1/Courses - null null
+2025-10-07 01:14:20.887 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:14:20.890 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.CoursesController.GetAllCourses (CollegeManagementAPI3)'
+2025-10-07 01:14:20.897 +05:30 [INF] Route matched with {action = "GetAllCourses", controller = "Courses"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAllCourses() on controller CollegeManagementAPI3.Controllers.CoursesController (CollegeManagementAPI3).
+2025-10-07 01:14:20.922 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Description], [c].[Name]
+FROM [Courses] AS [c]
+2025-10-07 01:14:20.941 +05:30 [INF] Executing OkObjectResult, writing value of type 'CollegeManagementAPI3.Models.ApiResponse`1[[System.Collections.Generic.List`1[[CollegeManagementAPI3.Models.Course, CollegeManagementAPI3, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-07 01:14:20.952 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.CoursesController.GetAllCourses (CollegeManagementAPI3) in 50.6206ms
+2025-10-07 01:14:20.955 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/api/v1/Courses - null null
+2025-10-07 01:14:20.956 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.CoursesController.GetAllCourses (CollegeManagementAPI3)'
+2025-10-07 01:14:20.963 +05:30 [INF] CORS policy execution successful.
+2025-10-07 01:14:20.966 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/api/v1/Courses - 200 null application/json; charset=utf-8 97.3032ms
+2025-10-07 01:14:20.968 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.CoursesController.GetAllCourses (CollegeManagementAPI3)'
+2025-10-07 01:14:20.984 +05:30 [INF] Route matched with {action = "GetAllCourses", controller = "Courses"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAllCourses() on controller CollegeManagementAPI3.Controllers.CoursesController (CollegeManagementAPI3).
+2025-10-07 01:14:20.991 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Description], [c].[Name]
+FROM [Courses] AS [c]
+2025-10-07 01:14:21.005 +05:30 [INF] Executing OkObjectResult, writing value of type 'CollegeManagementAPI3.Models.ApiResponse`1[[System.Collections.Generic.List`1[[CollegeManagementAPI3.Models.Course, CollegeManagementAPI3, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-07 01:14:21.010 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.CoursesController.GetAllCourses (CollegeManagementAPI3) in 22.89ms
+2025-10-07 01:14:21.016 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.CoursesController.GetAllCourses (CollegeManagementAPI3)'
+2025-10-07 01:14:21.018 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/api/v1/Courses - 200 null application/json; charset=utf-8 63.2052ms
+2025-10-07 01:50:18.644 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 01:50:20.076 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 01:54:11.882 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 01:54:13.330 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 01:55:16.189 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 01:55:17.132 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 02:01:36.721 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 02:01:38.764 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 02:02:34.487 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 02:02:35.646 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 02:03:19.454 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 02:03:20.985 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 02:05:08.231 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 02:05:10.189 +05:30 [INF] Now listening on: https://localhost:7120
+2025-10-07 02:05:11.777 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-07 02:05:12.957 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-07 02:05:15.685 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-07 02:05:17.290 +05:30 [INF] Hosting environment: Development
+2025-10-07 02:05:25.288 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-07 02:05:28.701 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-07 02:05:28.712 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 13028.7555ms
+2025-10-07 02:05:28.912 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-07 02:05:30.858 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 2157.7185ms
+2025-10-07 02:05:37.817 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 8904.637ms
+2025-10-07 02:05:37.955 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-07 02:05:41.752 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 3796.427ms
+2025-10-07 02:05:44.808 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-07 02:05:45.436 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 628.3627ms
+2025-10-07 09:31:05.347 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 09:31:06.300 +05:30 [WRN] Overriding address(es) 'https://localhost:7120, http://localhost:5128'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-07 09:31:06.338 +05:30 [INF] Now listening on: http://[::]:80
+2025-10-07 09:31:06.667 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-07 09:31:07.642 +05:30 [INF] Hosting environment: Development
+2025-10-07 09:31:07.730 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-07 09:55:17.488 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 09:55:21.346 +05:30 [WRN] Overriding address(es) 'https://localhost:7120, http://localhost:5128'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-07 09:55:23.245 +05:30 [INF] Now listening on: http://[::]:80
+2025-10-07 09:55:25.882 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-07 09:55:26.582 +05:30 [INF] Hosting environment: Development
+2025-10-07 09:55:27.578 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-07 10:11:21.602 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:11:21.990 +05:30 [WRN] Overriding address(es) 'https://localhost:7120, http://localhost:5128'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-07 10:11:22.035 +05:30 [INF] Now listening on: http://[::]:80
+2025-10-07 10:11:22.518 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-07 10:11:22.535 +05:30 [INF] Hosting environment: Development
+2025-10-07 10:11:22.542 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-07 10:13:17.477 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:13:17.741 +05:30 [WRN] Overriding address(es) 'https://localhost:7120, http://localhost:5128'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-10-07 10:13:17.773 +05:30 [INF] Now listening on: http://[::]:80
+2025-10-07 10:13:17.948 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-07 10:13:17.960 +05:30 [INF] Hosting environment: Development
+2025-10-07 10:13:17.964 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-07 10:17:03.133 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:17:03.918 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 10:20:39.234 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:20:41.751 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 10:21:44.953 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:21:46.439 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 10:22:48.172 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:22:49.028 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-07 10:22:49.629 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-07 10:22:49.774 +05:30 [INF] Hosting environment: Development
+2025-10-07 10:22:50.278 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger - null null
+2025-10-07 10:22:50.478 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-07 10:22:51.940 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger - 301 0 null 1715.0154ms
+2025-10-07 10:22:52.819 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.html - null null
+2025-10-07 10:22:53.239 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.html - 200 null text/html;charset=utf-8 428.2666ms
+2025-10-07 10:22:53.283 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - null null
+2025-10-07 10:22:53.288 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-07 10:22:53.287 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - null null
+2025-10-07 10:22:53.288 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_vs/browserLink - null null
+2025-10-07 10:22:53.326 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - null null
+2025-10-07 10:22:53.372 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 84.3803ms
+2025-10-07 10:22:53.493 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-10-07 10:22:53.494 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-10-07 10:22:53.618 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-10-07 10:22:53.854 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - 200 144929 text/css 528.289ms
+2025-10-07 10:22:53.926 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - 200 312163 text/javascript 638.6679ms
+2025-10-07 10:22:53.973 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 684.6957ms
+2025-10-07 10:22:54.119 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - 200 1061536 text/javascript 835.6447ms
+2025-10-07 10:22:54.350 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - null null
+2025-10-07 10:22:54.371 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/favicon-32x32.png - null null
+2025-10-07 10:22:54.486 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-10-07 10:22:54.487 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 137.0553ms
+2025-10-07 10:22:54.573 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/favicon-32x32.png - 200 628 image/png 201.5894ms
+2025-10-07 10:25:40.648 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:25:41.514 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 10:25:49.155 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:25:50.816 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 10:26:46.180 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:26:46.846 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 10:36:53.795 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:36:54.738 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 10:40:48.465 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:40:48.975 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-07 10:40:49.480 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-07 10:40:49.484 +05:30 [INF] Hosting environment: Development
+2025-10-07 10:40:49.595 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-07 10:40:50.380 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.html - null null
+2025-10-07 10:40:52.238 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.html - 200 null text/html;charset=utf-8 1867.4211ms
+2025-10-07 10:40:52.327 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_vs/browserLink - null null
+2025-10-07 10:40:52.772 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-07 10:40:53.134 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 362.2985ms
+2025-10-07 10:40:53.645 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 1325.4719ms
+2025-10-07 10:40:54.094 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - null null
+2025-10-07 10:40:54.228 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 134.8371ms
+2025-10-07 10:45:54.008 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5128/api/v1.0/Users/login - application/json 64
+2025-10-07 10:45:54.259 +05:30 [INF] CORS policy execution successful.
+2025-10-07 10:45:54.636 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3)'
+2025-10-07 10:45:54.992 +05:30 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(CollegeManagementAPI3.Dtos.LoginDto) on controller CollegeManagementAPI3.Controllers.UsersController (CollegeManagementAPI3).
+2025-10-07 10:45:57.301 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-07 10:45:57.327 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-07 10:46:00.532 +05:30 [INF] Executed DbCommand (199ms) [Parameters=[@__dto_Email_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[PasswordHash], [u].[Role], [u].[StudentId]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__dto_Email_0
+2025-10-07 10:46:00.625 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'CollegeManagementAPI3.Models.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-07 10:46:00.689 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3) in 5664.0026ms
+2025-10-07 10:46:00.696 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3)'
+2025-10-07 10:46:00.741 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5128/api/v1.0/Users/login - 401 null application/json; charset=utf-8 6745.5465ms
+2025-10-07 10:48:29.836 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:48:33.126 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 10:49:27.958 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:49:29.644 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 10:53:16.978 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:53:17.829 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://[::1]:7120: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-07 10:57:07.066 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-07 10:57:07.576 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-07 10:57:07.591 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-07 10:57:07.596 +05:30 [INF] Hosting environment: Development
+2025-10-07 10:57:07.599 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-07 11:01:16.001 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.html - null null
+2025-10-07 11:01:17.423 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.html - 200 null text/html;charset=utf-8 1445.292ms
+2025-10-07 11:01:17.984 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - null null
+2025-10-07 11:01:18.636 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 653.1665ms
+2025-10-07 11:23:11.071 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.html - null null
+2025-10-07 11:23:11.192 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.html - 200 null text/html;charset=utf-8 124.3294ms
+2025-10-07 11:23:11.270 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - null null
+2025-10-07 11:23:11.274 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - null null
+2025-10-07 11:23:11.291 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - null null
+2025-10-07 11:23:11.709 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-10-07 11:23:11.716 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-10-07 11:23:11.833 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - 200 1061536 text/javascript 562.7165ms
+2025-10-07 11:23:11.834 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-10-07 11:23:11.850 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - 200 312163 text/javascript 577.1591ms
+2025-10-07 11:23:11.874 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - 200 144929 text/css 583.0568ms
+2025-10-07 11:23:12.570 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - null null
+2025-10-07 11:23:12.655 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/favicon-32x32.png - null null
+2025-10-07 11:23:12.702 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-10-07 11:23:12.707 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/favicon-32x32.png - 200 628 image/png 51.7561ms
+2025-10-07 11:23:12.824 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 254.0795ms
+2025-10-07 11:25:41.921 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5128/api/v1.0/Users/login - application/json 61
+2025-10-07 11:25:42.010 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-07 11:25:42.029 +05:30 [INF] CORS policy execution successful.
+2025-10-07 11:25:42.262 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3)'
+2025-10-07 11:25:42.418 +05:30 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(CollegeManagementAPI3.Dtos.LoginDto) on controller CollegeManagementAPI3.Controllers.UsersController (CollegeManagementAPI3).
+2025-10-07 11:25:44.719 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-07 11:25:44.723 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-07 11:25:47.521 +05:30 [INF] Executed DbCommand (221ms) [Parameters=[@__dto_Email_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[PasswordHash], [u].[Role], [u].[StudentId]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__dto_Email_0
+2025-10-07 11:25:48.158 +05:30 [INF] Executing OkObjectResult, writing value of type 'CollegeManagementAPI3.Models.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-07 11:25:48.297 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3) in 5858.5818ms
+2025-10-07 11:25:48.303 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3)'
+2025-10-07 11:25:48.352 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5128/api/v1.0/Users/login - 200 null application/json; charset=utf-8 6430.4931ms
+2025-10-07 11:28:34.126 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5128/api/v1/Users/login - null null
+2025-10-07 11:28:34.227 +05:30 [INF] CORS policy execution successful.
+2025-10-07 11:28:34.257 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5128/api/v1/Users/login - 204 null null 147.6253ms
+2025-10-07 11:28:34.275 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5128/api/v1/Users/login - application/json 52
+2025-10-07 11:28:34.294 +05:30 [INF] CORS policy execution successful.
+2025-10-07 11:28:34.309 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3)'
+2025-10-07 11:28:34.325 +05:30 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(CollegeManagementAPI3.Dtos.LoginDto) on controller CollegeManagementAPI3.Controllers.UsersController (CollegeManagementAPI3).
+2025-10-07 11:28:34.688 +05:30 [INF] Executed DbCommand (146ms) [Parameters=[@__dto_Email_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[PasswordHash], [u].[Role], [u].[StudentId]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__dto_Email_0
+2025-10-07 11:28:34.925 +05:30 [INF] Executing OkObjectResult, writing value of type 'CollegeManagementAPI3.Models.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-07 11:28:34.941 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3) in 611.3115ms
+2025-10-07 11:28:34.948 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3)'
+2025-10-07 11:28:34.955 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5128/api/v1/Users/login - 200 null application/json; charset=utf-8 679.5959ms
+2025-10-07 11:28:43.852 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5128/api/v1/Students - null null
+2025-10-07 11:28:43.852 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5128/api/v1/Students - null null
+2025-10-07 11:28:43.887 +05:30 [INF] CORS policy execution successful.
+2025-10-07 11:28:43.934 +05:30 [INF] CORS policy execution successful.
+2025-10-07 11:28:43.937 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5128/api/v1/Students - 204 null null 85.5467ms
+2025-10-07 11:28:43.960 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5128/api/v1/Students - 204 null null 108.6183ms
+2025-10-07 11:28:43.986 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/api/v1/Students - null null
+2025-10-07 11:28:44.070 +05:30 [INF] CORS policy execution successful.
+2025-10-07 11:28:44.485 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3)'
+2025-10-07 11:28:44.587 +05:30 [INF] Route matched with {action = "GetStudents", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStudents() on controller CollegeManagementAPI3.Controllers.StudentsController (CollegeManagementAPI3).
+2025-10-07 11:28:45.149 +05:30 [INF] Executed DbCommand (38ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Department], [s].[Name], [s].[RollNo]
+FROM [Students] AS [s]
+2025-10-07 11:28:45.215 +05:30 [INF] Executing OkObjectResult, writing value of type 'CollegeManagementAPI3.Models.ApiResponse`1[[System.Collections.Generic.List`1[[CollegeManagementAPI3.Models.Student, CollegeManagementAPI3, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-07 11:28:45.292 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3) in 693.7428ms
+2025-10-07 11:28:45.299 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/api/v1/Students - null null
+2025-10-07 11:28:45.301 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3)'
+2025-10-07 11:28:45.314 +05:30 [INF] CORS policy execution successful.
+2025-10-07 11:28:45.317 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/api/v1/Students - 200 null application/json; charset=utf-8 1330.8896ms
+2025-10-07 11:28:45.345 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3)'
+2025-10-07 11:28:45.362 +05:30 [INF] Route matched with {action = "GetStudents", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStudents() on controller CollegeManagementAPI3.Controllers.StudentsController (CollegeManagementAPI3).
+2025-10-07 11:28:45.398 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Department], [s].[Name], [s].[RollNo]
+FROM [Students] AS [s]
+2025-10-07 11:28:45.410 +05:30 [INF] Executing OkObjectResult, writing value of type 'CollegeManagementAPI3.Models.ApiResponse`1[[System.Collections.Generic.List`1[[CollegeManagementAPI3.Models.Student, CollegeManagementAPI3, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-07 11:28:45.414 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3) in 45.5084ms
+2025-10-07 11:28:45.418 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.StudentsController.GetStudents (CollegeManagementAPI3)'
+2025-10-07 11:28:45.421 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/api/v1/Students - 200 null application/json; charset=utf-8 121.9948ms

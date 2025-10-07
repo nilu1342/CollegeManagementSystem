@@ -1,0 +1,42 @@
+2025-10-04 13:29:00.858 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 13:29:01.030 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 13:29:02.065 +05:30 [INF] Executed DbCommand (44ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-04 13:29:02.259 +05:30 [INF] Executed DbCommand (133ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-10-04 13:29:02.267 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-04 13:29:02.276 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-10-04 13:29:02.561 +05:30 [INF] Executed DbCommand (233ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2025-10-04 13:29:02.594 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-04 13:39:06.377 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-04 13:39:09.992 +05:30 [INF] Now listening on: https://localhost:7120
+2025-10-04 13:39:11.045 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-04 13:39:11.222 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-04 13:39:13.774 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-04 13:39:13.949 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-04 13:39:13.958 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 2913.4905ms
+2025-10-04 13:39:13.961 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-04 13:39:14.363 +05:30 [INF] Hosting environment: Development
+2025-10-04 13:39:14.403 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 455.6864ms
+2025-10-04 13:39:14.430 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-04 13:39:14.588 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 626.5786ms
+2025-10-04 13:39:14.691 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-04 13:39:15.691 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 1000.1522ms
+2025-10-04 13:39:59.096 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/api/Students - null null
+2025-10-04 13:39:59.146 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.StudentsController.GetAllStudents (CollegeManagementAPI3)'
+2025-10-04 13:39:59.172 +05:30 [INF] Route matched with {action = "GetAllStudents", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAllStudents() on controller CollegeManagementAPI3.Controllers.StudentsController (CollegeManagementAPI3).
+2025-10-04 13:39:59.976 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 13:39:59.984 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 13:40:01.484 +05:30 [INF] Executed DbCommand (68ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Department], [s].[Name], [s].[RollNo]
+FROM [Students] AS [s]
+2025-10-04 13:40:01.607 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[CollegeManagementAPI3.Models.Student, CollegeManagementAPI3, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-04 13:40:01.625 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.StudentsController.GetAllStudents (CollegeManagementAPI3) in 2440.8077ms
+2025-10-04 13:40:01.627 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.StudentsController.GetAllStudents (CollegeManagementAPI3)'
+2025-10-04 13:40:01.647 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/api/Students - 200 null application/json; charset=utf-8 2551.1449ms
+2025-10-04 14:03:11.976 +05:30 [INF] Application is shutting down...

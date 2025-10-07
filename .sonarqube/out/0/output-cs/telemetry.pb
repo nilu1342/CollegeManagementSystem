@@ -1,0 +1,1 @@
+SR=C:\project\CollegeManagementAPI3\CollegeManagementAPI3.csproj¢net8.0òCSharp12

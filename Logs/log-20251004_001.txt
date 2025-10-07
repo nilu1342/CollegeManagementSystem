@@ -1,0 +1,18 @@
+2025-10-04 13:28:48.565 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 13:28:48.778 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 13:28:49.224 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 13:28:49.225 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 13:28:59.884 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-04 13:29:00.329 +05:30 [INF] Now listening on: https://localhost:7120
+2025-10-04 13:29:00.335 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-04 13:29:00.744 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-04 13:29:01.003 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-04 13:29:01.026 +05:30 [INF] Hosting environment: Development
+2025-10-04 13:29:01.068 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-04 13:29:01.465 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 464.1277ms
+2025-10-04 13:29:01.782 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-04 13:29:01.791 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-04 13:29:01.812 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 20.8107ms
+2025-10-04 13:29:01.878 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 95.242ms
+2025-10-04 13:29:03.291 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-04 13:29:03.323 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 31.6667ms

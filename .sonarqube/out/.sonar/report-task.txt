@@ -1,0 +1,6 @@
+projectKey=college-management-backend
+serverUrl=http://localhost:9000
+serverVersion=25.10.0.114319
+dashboardUrl=http://localhost:9000/dashboard?id=college-management-backend
+ceTaskId=59349a7d-ed21-4927-883c-25f9ece09c88
+ceTaskUrl=http://localhost:9000/api/ce/task?id=59349a7d-ed21-4927-883c-25f9ece09c88

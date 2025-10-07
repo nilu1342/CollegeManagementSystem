@@ -1,0 +1,107 @@
+2025-10-04 15:37:49.272 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 15:37:49.403 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 15:37:51.011 +05:30 [INF] Executed DbCommand (40ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-04 15:37:51.139 +05:30 [INF] Executed DbCommand (94ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-10-04 15:37:51.152 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-04 15:37:51.155 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-10-04 15:37:51.270 +05:30 [INF] Executed DbCommand (58ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2025-10-04 15:37:51.305 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-04 16:22:41.022 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-04 16:22:41.878 +05:30 [INF] Now listening on: https://localhost:7120
+2025-10-04 16:22:41.882 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-04 16:22:42.481 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-04 16:22:42.559 +05:30 [INF] Hosting environment: Development
+2025-10-04 16:22:42.562 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-04 16:22:44.130 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-04 16:22:44.669 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 541.8249ms
+2025-10-04 16:22:44.670 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-04 16:22:44.696 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-04 16:22:44.820 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 149.9108ms
+2025-10-04 16:22:45.051 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 354.6575ms
+2025-10-04 16:22:45.150 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-04 16:22:45.299 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 148.491ms
+2025-10-04 16:35:07.887 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-04 16:35:08.490 +05:30 [INF] Now listening on: https://localhost:7120
+2025-10-04 16:35:08.497 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-04 16:35:08.777 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-04 16:35:08.783 +05:30 [INF] Hosting environment: Development
+2025-10-04 16:35:08.786 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-04 16:35:11.743 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-04 16:35:13.564 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 1825.8943ms
+2025-10-04 16:35:16.263 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-04 16:35:16.311 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 47.9762ms
+2025-10-04 16:35:17.409 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-04 16:35:17.558 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 148.5786ms
+2025-10-04 16:35:19.210 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-04 16:35:19.267 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 56.1577ms
+2025-10-04 16:43:59.019 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-04 16:43:59.448 +05:30 [INF] Now listening on: https://localhost:7120
+2025-10-04 16:43:59.452 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-04 16:43:59.702 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-04 16:43:59.801 +05:30 [INF] Hosting environment: Development
+2025-10-04 16:43:59.803 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-04 16:43:59.867 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-04 16:44:00.398 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 533.1827ms
+2025-10-04 16:44:00.473 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-04 16:44:00.473 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-04 16:44:00.502 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 28.259ms
+2025-10-04 16:44:00.567 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 94.2182ms
+2025-10-04 16:44:01.250 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-04 16:44:01.319 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 68.8479ms
+2025-10-04 16:44:07.616 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-04 16:44:08.099 +05:30 [INF] Now listening on: https://localhost:7120
+2025-10-04 16:44:08.110 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-04 16:44:08.396 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-04 16:44:08.738 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-04 16:44:08.792 +05:30 [INF] Hosting environment: Development
+2025-10-04 16:44:08.810 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-04 16:44:09.176 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 442.5249ms
+2025-10-04 16:44:09.216 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-04 16:44:09.216 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-04 16:44:09.248 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 32.1314ms
+2025-10-04 16:44:09.323 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 107.0037ms
+2025-10-04 16:44:09.691 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-04 16:44:09.742 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 50.9646ms
+2025-10-04 17:20:50.636 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-04 17:20:50.757 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 120.3449ms
+2025-10-04 17:20:50.853 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-04 17:20:50.884 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-04 17:20:51.016 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 163.4648ms
+2025-10-04 17:20:51.165 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 281.1622ms
+2025-10-04 17:20:51.265 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-04 17:20:51.302 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 37.1698ms
+2025-10-04 23:58:29.332 +05:30 [INF] User profile is available. Using 'C:\Users\dharm\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-04 23:58:29.994 +05:30 [INF] Now listening on: https://localhost:7120
+2025-10-04 23:58:30.005 +05:30 [INF] Now listening on: http://localhost:5128
+2025-10-04 23:58:30.220 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-04 23:58:30.228 +05:30 [INF] Hosting environment: Development
+2025-10-04 23:58:30.231 +05:30 [INF] Content root path: C:\project\CollegeManagementAPI3
+2025-10-04 23:58:32.238 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/index.html - null null
+2025-10-04 23:58:35.775 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/index.html - 200 null text/html;charset=utf-8 3538.8814ms
+2025-10-04 23:58:35.802 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-04 23:58:35.804 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/_vs/browserLink - null null
+2025-10-04 23:58:36.485 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 682.5101ms
+2025-10-04 23:58:36.993 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/_vs/browserLink - 200 null text/javascript; charset=UTF-8 1188.608ms
+2025-10-04 23:58:37.204 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - null null
+2025-10-04 23:58:38.101 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 897.5151ms
+2025-10-04 23:59:16.360 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7120/api/v1/Users/login - application/json 62
+2025-10-04 23:59:16.387 +05:30 [INF] CORS policy execution successful.
+2025-10-04 23:59:16.475 +05:30 [INF] Executing endpoint 'CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3)'
+2025-10-04 23:59:16.542 +05:30 [INF] Route matched with {action = "Login", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(CollegeManagementAPI3.Dtos.LoginDto) on controller CollegeManagementAPI3.Controllers.UsersController (CollegeManagementAPI3).
+2025-10-04 23:59:17.968 +05:30 [WRN] No store type was specified for the decimal property 'BalanceAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 23:59:17.974 +05:30 [WRN] No store type was specified for the decimal property 'PaidAmount' on entity type 'Fee'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-04 23:59:19.583 +05:30 [INF] Executed DbCommand (132ms) [Parameters=[@__dto_Email_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[PasswordHash], [u].[Role], [u].[StudentId]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__dto_Email_0
+2025-10-04 23:59:19.997 +05:30 [INF] Executing OkObjectResult, writing value of type 'CollegeManagementAPI3.Models.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-04 23:59:20.047 +05:30 [INF] Executed action CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3) in 3491.7381ms
+2025-10-04 23:59:20.051 +05:30 [INF] Executed endpoint 'CollegeManagementAPI3.Controllers.UsersController.Login (CollegeManagementAPI3)'
+2025-10-04 23:59:20.080 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7120/api/v1/Users/login - 200 null application/json; charset=utf-8 3720.5167ms
