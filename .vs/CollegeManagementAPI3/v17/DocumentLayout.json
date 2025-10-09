@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\project\\CollegeManagementAPI3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -17,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -63,20 +67,12 @@
       "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|c:\\project\\collegemanagementapi3\\migrations\\20251004044839_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C441B23-EA3D-4BA4-8933-F4DA27711FC5}|CollegeManagementAPI3.csproj|solutionrelative:migrations\\20251004044839_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,85 +82,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\project\\CollegeManagementAPI3\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAKQAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAKQAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-04T04:35:16.664Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\project\\CollegeManagementAPI3\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAADaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-04T04:22:55.701Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Fee.cs",
-              "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Models\\Fee.cs",
-              "RelativeDocumentMoniker": "Models\\Fee.cs",
-              "ToolTip": "C:\\project\\CollegeManagementAPI3\\Models\\Fee.cs",
-              "RelativeToolTip": "Models\\Fee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T04:30:12.868Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Mark.cs",
-              "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Models\\Mark.cs",
-              "RelativeDocumentMoniker": "Models\\Mark.cs",
-              "ToolTip": "C:\\project\\CollegeManagementAPI3\\Models\\Mark.cs",
-              "RelativeToolTip": "Models\\Mark.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T04:29:42.817Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Student.cs",
-              "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Models\\Student.cs",
-              "RelativeDocumentMoniker": "Models\\Student.cs",
-              "ToolTip": "C:\\project\\CollegeManagementAPI3\\Models\\Student.cs",
-              "RelativeToolTip": "Models\\Student.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T04:29:25.827Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
               "ToolTip": "C:\\project\\CollegeManagementAPI3\\Data\\AppDbContext.cs",
               "RelativeToolTip": "Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T04:33:57.635Z"
+              "WhenOpened": "2025-10-04T04:33:57.635Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Models\\User.cs",
               "RelativeDocumentMoniker": "Models\\User.cs",
@@ -176,7 +124,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "UsersController.cs",
               "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
@@ -189,7 +137,68 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
+              "Title": "Fee.cs",
+              "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Models\\Fee.cs",
+              "RelativeDocumentMoniker": "Models\\Fee.cs",
+              "ToolTip": "C:\\project\\CollegeManagementAPI3\\Models\\Fee.cs",
+              "RelativeToolTip": "Models\\Fee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T04:30:12.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\project\\CollegeManagementAPI3\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAADaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-04T04:22:55.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\project\\CollegeManagementAPI3\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T10:23:56.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\project\\CollegeManagementAPI3\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T04:29:25.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Mark.cs",
+              "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Models\\Mark.cs",
+              "RelativeDocumentMoniker": "Models\\Mark.cs",
+              "ToolTip": "C:\\project\\CollegeManagementAPI3\\Models\\Mark.cs",
+              "RelativeToolTip": "Models\\Mark.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T04:29:42.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Course.cs",
               "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Models\\Course.cs",
               "RelativeDocumentMoniker": "Models\\Course.cs",
@@ -201,7 +210,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "StudentsController.cs",
               "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Controllers\\StudentsController.cs",
               "RelativeDocumentMoniker": "Controllers\\StudentsController.cs",
@@ -213,7 +222,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Dockerfile",
               "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Dockerfile",
               "RelativeDocumentMoniker": "Dockerfile",
@@ -225,7 +234,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "ApiResponse.cs",
               "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Models\\ApiResponse.cs",
               "RelativeDocumentMoniker": "Models\\ApiResponse.cs",
@@ -237,7 +246,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "MarksController.cs",
               "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Controllers\\MarksController.cs",
               "RelativeDocumentMoniker": "Controllers\\MarksController.cs",
@@ -249,7 +258,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "FeesController.cs",
               "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Controllers\\FeesController.cs",
               "RelativeDocumentMoniker": "Controllers\\FeesController.cs",
@@ -261,7 +270,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "CoursesController.cs",
               "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Controllers\\CoursesController.cs",
               "RelativeDocumentMoniker": "Controllers\\CoursesController.cs",
@@ -270,18 +279,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAJIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-04T04:38:35.524Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "AppDbContextFactory.cs",
-              "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Data\\AppDbContextFactory.cs",
-              "RelativeDocumentMoniker": "Data\\AppDbContextFactory.cs",
-              "ToolTip": "C:\\project\\CollegeManagementAPI3\\Data\\AppDbContextFactory.cs",
-              "RelativeToolTip": "Data\\AppDbContextFactory.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T10:23:56.735Z"
             },
             {
               "$type": "Document",
@@ -294,18 +291,6 @@
               "ViewState": "AgIAAAIAAAAAAAAAAAAqwBUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-04T04:32:27.117Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "20251004044839_InitialCreate.cs",
-              "DocumentMoniker": "C:\\project\\CollegeManagementAPI3\\Migrations\\20251004044839_InitialCreate.cs",
-              "RelativeDocumentMoniker": "Migrations\\20251004044839_InitialCreate.cs",
-              "ToolTip": "C:\\project\\CollegeManagementAPI3\\Migrations\\20251004044839_InitialCreate.cs",
-              "RelativeToolTip": "Migrations\\20251004044839_InitialCreate.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T04:48:40.166Z"
             },
             {
               "$type": "Document",
