@@ -21,10 +21,10 @@ Log.Logger = new LoggerConfiguration()
 builder.Host.UseSerilog();
 
 // ---------------------------
-// Add DbContext
+// Add DbContext (PostgreSQL)
 // ---------------------------
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"))
+    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection"))
 );
 
 // ---------------------------
@@ -78,8 +78,8 @@ builder.Services.AddCors(options =>
     options.AddPolicy("AllowFrontend", policy =>
     {
         policy.WithOrigins(
-            "https://college-management-frontend-eight.vercel.app", // deployed frontend
-            "http://localhost:3000"                                   // local frontend
+            "https://college-management-frontend-eight.vercel.app",
+            "http://localhost:3000"
         )
         .AllowAnyHeader()
         .AllowAnyMethod();
@@ -123,13 +123,10 @@ builder.Services.AddSwaggerGen(c =>
 var app = builder.Build();
 
 // ---------------------------
-// Swagger in Development
+// Swagger
 // ---------------------------
-if (app.Environment.IsDevelopment())
-{
-    app.UseSwagger();
-    app.UseSwaggerUI();
-}
+app.UseSwagger();
+app.UseSwaggerUI();
 
 // ---------------------------
 // Global Exception Handling
@@ -157,7 +154,6 @@ app.Use(async (context, next) =>
 // ---------------------------
 // Middleware
 // ---------------------------
-//app.UseHttpsRedirection();
 app.UseCors("AllowFrontend");
 app.UseAuthentication();
 app.UseAuthorization();

@@ -170,5 +170,6 @@ C:\project\CollegeManagementAPI3\obj\Debug\net8.0\CollegeManagementAPI3.pdb
 C:\project\CollegeManagementAPI3\obj\Debug\net8.0\CollegeManagementAPI3.genruntimeconfig.cache
 C:\project\CollegeManagementAPI3\obj\Debug\net8.0\ref\CollegeManagementAPI3.dll
 C:\project\CollegeManagementAPI3\bin\Debug\net8.0\Newtonsoft.Json.dll
-C:\project\CollegeManagementAPI3\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\project\CollegeManagementAPI3\obj\Debug\net8.0\CollegeManagementAPI3.sourcelink.json
+C:\project\CollegeManagementAPI3\bin\Debug\net8.0\Npgsql.dll
+C:\project\CollegeManagementAPI3\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
